@@ -1,0 +1,33 @@
+{
+  "courses": [
+    { "id": "C1", "name": "Math Analysis", "teacher_id": "T1", "group_id": "G1", "hours_per_week": 3 },
+    { "id": "C2", "name": "Physics",       "teacher_id": "T2", "group_id": "G1", "hours_per_week": 2 },
+    { "id": "C3", "name": "Programming",   "teacher_id": "T3", "group_id": "G1", "hours_per_week": 3 }
+  ],
+  "teachers": [
+    { "id": "T1", "name": "Dr. Math" },
+    { "id": "T2", "name": "Dr. Phys" },
+    { "id": "T3", "name": "Mr. Code" }
+  ],
+  "rooms": [
+    { "id": "R1", "name": "Room-101", "capacity": 40, "is_lab": false },
+    { "id": "R2", "name": "Lab-201",  "capacity": 30, "is_lab": true }
+  ],
+  "timeslots": [
+    { "day": 0, "slot": 0 },
+    { "day": 0, "slot": 1 },
+    { "day": 0, "slot": 2 },
+    { "day": 1, "slot": 0 },
+    { "day": 1, "slot": 1 },
+    { "day": 1, "slot": 2 },
+    { "day": 2, "slot": 0 },
+    { "day": 2, "slot": 1 },
+    { "day": 2, "slot": 2 },
+    { "day": 3, "slot": 0 },
+    { "day": 3, "slot": 1 },
+    { "day": 3, "slot": 2 },
+    { "day": 4, "slot": 0 },
+    { "day": 4, "slot": 1 },
+    { "day": 4, "slot": 2 }
+  ]
+}
